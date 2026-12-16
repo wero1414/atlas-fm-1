@@ -1405,5 +1405,41 @@
   "sounds": "None",
   "sequencer": "None",
   "midi": "OUT: every key/button/knob as USB-MIDI notes"
+ },
+ {
+  "name": "TATER for SLOOP 2.8.5",
+  "author": "Davy DeGravy",
+  "family": "SLOOP",
+  "status": "Web installer",
+  "license": "GPL-3.0-only",
+  "clock": "MIDI clock in, USB clock out",
+  "why": "Guides players from their first drum pattern to a complete song in 30 interactive lessons. Follow prompts on the FM-1 in English or French.",
+  "features": "SLOOP 2.8.5 with the TATER lesson player, drum programming, bass, melody and arrangement exercises. Export music before starting lessons.",
+  "repo": "https://github.com/davydegravy/tater-sloop2",
+  "install": "https://davydegravy.github.io/tater-sloop2/webapp/installer/",
+  "purpose": "Groovebox",
+  "emulates": "SLOOP four-track groovebox with guided lessons",
+  "engines": "12 synthesis engines",
+  "sounds": "153 sounds and 37 drum kits",
+  "sequencer": "3 synth tracks and drums, 64 steps, song mode",
+  "midi": "MIDI in and out per track, USB clock out"
+ },
+ {
+  "name": "TATER for CoralFlower 8.0.1",
+  "author": "Davy DeGravy",
+  "family": "FoMni",
+  "status": "Web installer",
+  "license": "GPL-3.0-only",
+  "clock": "USB MIDI in and out",
+  "why": "Teaches chord playing on the FM-1 with 30 interactive CoralFlower Basics lessons. Follow prompts on the FM-1 in English or French.",
+  "features": "CoralFlower 8.0.1 with the TATER lesson player, guided chord exercises and independent backing tracks. Check firmware compatibility and back up before installing.",
+  "repo": "https://github.com/davydegravy/tater-coralflower-8.0.1-fm1",
+  "install": "https://davydegravy.github.io/tater-coralflower-8.0.1-fm1/",
+  "purpose": "Chord instrument",
+  "emulates": "CoralFlower chord instrument with guided lessons",
+  "engines": "Virtual analog and FM",
+  "sounds": "About 60 sounds",
+  "sequencer": "10 patterns, chords, bass, drums and layer, song mode",
+  "midi": "USB MIDI, chords and sequencer parts on separate channels"
  }
 ]
