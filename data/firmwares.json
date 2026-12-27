@@ -1405,5 +1405,26 @@
   "sounds": "None",
   "sequencer": "None",
   "midi": "OUT: every key/button/knob as USB-MIDI notes"
- }
+ },
+  {
+    "name": "3loomin8",
+    "author": "Acultur8",
+    "family": "Felucca",
+    "type": "Drum and synth groovebox",
+    "status": "0.2.56 r02 · Windows upgrade guide",
+    "license": "GPL-3.0-only",
+    "clock": "Internal timing; external MIDI clock Follow experimental",
+    "midi_in": "USB",
+    "why": "A standalone groovebox built on FM-1 X0X by Charles Vestal and Felucca.",
+    "features": "128-step patterns, Euclidean sequencing, NATRL variation, note-named pitch LFO limits, and a silent browser emulator. PLAY in SEQ or EDIT loops the selected pattern; PLAY in SONG starts the arrangement.",
+    "repo": "https://github.com/keyboy250/fm1-x0x-acultur8",
+    "install": "https://keyboy250.github.io/fm1-x0x-acultur8/release/0.2.56-patternv01/",
+    "rank": 2,
+    "purpose": "Drum machine",
+    "emulates": "808 and 909 drum machines with two synth parts",
+    "engines": "808 + 909 drums and two synth parts",
+    "sounds": "Drums and synth voices",
+    "sequencer": "Up to 128 steps, pattern looping while editing, and block arrangements",
+    "midi": "USB MIDI; external clock Follow remains experimental"
+  }
 ]
